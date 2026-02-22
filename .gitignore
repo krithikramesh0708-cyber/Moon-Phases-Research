@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# macOS
+.DS_Store
+
+# Data/Output (Optional: comment out if you want to track small CSVs)
+# data/*.csv
+*.png
+results/
+outputs/
+*.log
+
+# Project specific
+summary_statistics_by_moon_phase.csv
+model_comparison_return_sign.csv
+model_comparison_volatility.csv
+returns_histogram_by_moon_phase.png
+returns_boxplot_by_moon_phase.png
+returns_timeseries_by_moon_phase.png
+returns_and_moon_illumination_timeseries.png
+prediction_confidence_distributions.png
+calibration_curves_return_sign.png
+confusion_matrices_return_sign.png
